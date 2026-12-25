@@ -1,7 +1,7 @@
 # Hey, I'm Hana!
 <a href="www.linkedin.com/in/hanahasni"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-I am a second year computer science student, majoring in cybersecurity 😃. Here, I will be documenting my projects and potentially some writeup of all the new stuff that I'll learn along the way! I'm only getting started so stay tuned 🚀
+I am a cybersecurity fresh grad 😃
 
 ### Tech Stack
 <div>
